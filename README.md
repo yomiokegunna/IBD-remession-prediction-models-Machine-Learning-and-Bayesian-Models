@@ -1,1 +1,1 @@
-Machine Learning Models for remission predictions. (This repo also included Bayesian models with the same researh aim). The same dataset was employed for each research will data preprocessing methods and analysis were different based on required specifications
+Machine Learning Models for remission predictions. (This repo also included Bayesian models with the same researh aim). The same dataset was employed for each research. However, data preprocessing methods and analysis were different based on required specifications
